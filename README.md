@@ -1,0 +1,36 @@
+# Scoop Bucket for TabGecko
+
+Official Scoop bucket for **[TabGecko](https://tabgecko.com)** on Windows (x64).
+
+## Install
+
+```powershell
+scoop bucket add tabgecko https://github.com/Sucukdeluxe/scoop-tabgecko
+scoop install tabgecko
+```
+
+## Update
+
+```powershell
+scoop update tabgecko
+```
+
+## Uninstall
+
+```powershell
+scoop uninstall tabgecko
+```
+
+## Notes
+
+- Extracts the official `TabGecko-Setup-<version>.exe` payload from [Sucukdeluxe/tabgecko-releases](https://github.com/Sucukdeluxe/tabgecko-releases) and verifies the SHA-256 hash against the release checksum.
+- Browser kernels (Chromium and Firefox) are downloaded and verified inside TabGecko after launch.
+- Profile data is stored in `%LOCALAPPDATA%\TabGecko` and is preserved across Scoop updates.
+
+## Links
+
+- Website: https://tabgecko.com
+- Documentation: https://tabgecko.com/documentation/
+- Releases & SHA256SUMS: https://github.com/Sucukdeluxe/tabgecko-releases
+- MCP Server & Bridge: https://github.com/Sucukdeluxe/tabgecko-mcp
+- SDKs & OpenAPI: https://github.com/Sucukdeluxe/tabgecko-sdk
