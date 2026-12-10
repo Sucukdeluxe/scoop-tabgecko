@@ -1,5 +1,5 @@
 {
-  "version": "0.7.12",
+  "version": "0.7.13",
   "description": "Dual-engine Chromium and Firefox anti-detect browser with local REST API, 364 MCP tools, RPA automation, and encrypted cloud sync.",
   "homepage": "https://tabgecko.com",
   "license": {
@@ -8,8 +8,8 @@
   },
   "architecture": {
     "64bit": {
-      "url": "https://github.com/Sucukdeluxe/tabgecko-releases/releases/download/v0.7.12/TabGecko-Setup-0.7.12.exe#/dl.7z",
-      "hash": "1caedbdf445b13970a0fc612041752bbbc815c61aa9705f045d8574cdffbb865",
+      "url": "https://github.com/Sucukdeluxe/tabgecko-releases/releases/download/v0.7.13/TabGecko-Setup-0.7.13.exe#/dl.7z",
+      "hash": "bc22fa257d4d4cd283d3f8bc9e90ad75a0151bc19b4744d80a8e9bd0bbef834c",
       "pre_install": [
         "Expand-7zipArchive \"$dir\\`$PLUGINSDIR\\app-64.7z\" \"$dir\"",
         "Remove-Item \"$dir\\`$PLUGINSDIR\", \"$dir\\`$R0\", \"$dir\\uninstallerIcon.ico\" -Force -Recurse -ErrorAction SilentlyContinue"
