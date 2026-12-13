@@ -1,6 +1,6 @@
 {
-  "version": "0.7.20",
-  "description": "Dual-engine Chromium and Firefox anti-detect browser with local REST API, 364 MCP tools, RPA automation, and encrypted cloud sync.",
+  "version": "0.7.21",
+  "description": "Dual-engine Chromium and Firefox anti-detect browser with local REST API, 391 MCP tools, RPA automation, and encrypted cloud sync.",
   "homepage": "https://tabgecko.com",
   "license": {
     "identifier": "Proprietary",
@@ -8,8 +8,8 @@
   },
   "architecture": {
     "64bit": {
-      "url": "https://github.com/Sucukdeluxe/tabgecko-releases/releases/download/v0.7.20/TabGecko-Setup-0.7.20.exe#/dl.7z",
-      "hash": "6ba106080716e085a46d9780d6bbab0b46cb311bcd68f0f4978699b5d20aa5a3",
+      "url": "https://github.com/Sucukdeluxe/tabgecko-releases/releases/download/v0.7.21/TabGecko-Setup-0.7.21.exe#/dl.7z",
+      "hash": "2d7593f5e4d57a65b17c63e69218cf5a33748a05018f45591a6ce75028b95790",
       "pre_install": [
         "Expand-7zipArchive \"$dir\\`$PLUGINSDIR\\app-64.7z\" \"$dir\"",
         "Remove-Item \"$dir\\`$PLUGINSDIR\", \"$dir\\`$R0\", \"$dir\\uninstallerIcon.ico\" -Force -Recurse -ErrorAction SilentlyContinue"
