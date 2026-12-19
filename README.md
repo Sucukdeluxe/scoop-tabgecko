@@ -1,6 +1,6 @@
 # Scoop Bucket for TabGecko
 
-Official Scoop bucket for **[TabGecko](https://tabgecko.com)** on Windows (x64).
+Official Scoop bucket for **[TabGecko](https://tabgecko.com/go/github-scoop)** on Windows (x64).
 
 ## Install
 
@@ -29,8 +29,8 @@ scoop uninstall tabgecko
 
 ## Links
 
-- Website: https://tabgecko.com
-- Documentation: https://tabgecko.com/documentation/
+- Website: https://tabgecko.com/go/github-scoop
+- Documentation: https://tabgecko.com/go/github-scoop?to=docs
 - Releases & SHA256SUMS: https://github.com/Sucukdeluxe/tabgecko-releases
 - MCP Server & Bridge: https://github.com/Sucukdeluxe/tabgecko-mcp
 - SDKs & OpenAPI: https://github.com/Sucukdeluxe/tabgecko-sdk
